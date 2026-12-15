@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-brand: #c2410c;          /* road-sign orange */
+  --color-brand-dark: #9a3412;
+  --color-wrong: #dc2626;
+  --color-ok: #16a34a;
+  --color-ink: #0f172a;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: #f6f5f2;
+  color: #0f172a;
+}
+
+@utility card {
+  @apply rounded-2xl border border-stone-200 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.04)];
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-ink text-white hover:bg-slate-700;
+}
+@utility btn-brand {
+  @apply btn bg-brand text-white hover:bg-brand-dark;
+}
+@utility btn-ghost {
+  @apply btn border border-stone-300 bg-white text-slate-700 hover:bg-stone-100;
+}
+@utility btn-danger {
+  @apply btn border border-red-200 bg-white text-red-700 hover:bg-red-50;
+}
+@utility input {
+  @apply w-full rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm outline-none focus:border-slate-500 focus:ring-2 focus:ring-slate-200;
+}
+@utility label {
+  @apply mb-1 block text-sm font-medium text-slate-700;
+}
+
+.leaflet-container {
+  font-family: inherit;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  body {
+    background: white;
+  }
+  .card {
+    box-shadow: none;
+  }
+  .avoid-break {
+    break-inside: avoid;
+  }
+}

@@ -1,0 +1,14 @@
+# Web API
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+httpx>=0.27
+python-dotenv>=1.0
+# Computer vision
+ultralytics>=8.2        # YOLOv8 + ByteTrack (installs torch)
+lap>=0.5                # needed by ByteTrack
+opencv-python>=4.9
+numpy>=1.26
+imageio-ffmpeg>=0.5     # bundled ffmpeg for browser-playable H.264 output
+# Tests
+pytest>=8
