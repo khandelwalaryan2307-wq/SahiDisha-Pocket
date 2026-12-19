@@ -2,8 +2,6 @@
 
 > **Fines treat the symptom. SahiDisha finds the missing U-turn that causes it.**
 
-**iQOO Builders Cup – India Edition · Open Innovation track**
-
 Clip a phone to a railing or foot overbridge and press Start. SahiDisha learns the legal direction of traffic by itself, flags every two-wheeler riding on the wrong side, scores near-misses with pedestrians and oncoming vehicles, and tells the road authority **what to fix**, with evidence.
 
 ![Results page from our working prototype](docs/screenshots/results.jpg)
