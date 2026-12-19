@@ -53,7 +53,7 @@ Our working prototype (Python + Next.js, running on a laptop today) already does
 | Printable evidence report (English + Hindi) | ✅ working |
 | City hotspot map, before/after significance test, accuracy checker | ✅ working |
 | 23 unit tests on the core logic | ✅ passing |
-| Android app with on-device TFLite detection, GPS, gyro check | 🔜 Round 2 |
+
 
 <table>
 <tr>
@@ -105,10 +105,4 @@ On Windows, `Start-SahiDisha.bat` does all of this in one click.
 
 📄 **Full technical documentation** (algorithms, API, tests, limitations): [docs/TECHNICAL.md](docs/TECHNICAL.md)
 
-## Team
 
-| Member | Role |
-|---|---|
-| Bhavik Jaiswal | _role_ |
-| _name_ | _role_ |
-| _name_ | _role_ |
